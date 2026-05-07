@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1777631953366,
+    "user": "hieu",
+    "movieId": 5,
+    "movieName": "Demon Slayer",
+    "showtime": "2025-12-08T16:00:00",
+    "seats": [
+      "R4C2"
+    ],
+    "qty": 1,
+    "unitPrice": 120000,
+    "total": 120000,
+    "date": "2026-05-01T10:39:13.366Z"
+  }
+]

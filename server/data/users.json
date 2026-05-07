@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1777631775541,
+    "username": "testuser",
+    "password": "123456",
+    "registeredAt": "2026-05-01T10:36:15.541Z",
+    "lastLogin": "2026-05-01T10:36:22.079Z"
+  },
+  {
+    "id": 1777631932034,
+    "username": "hieu",
+    "password": "123",
+    "registeredAt": "2026-05-01T10:38:52.034Z",
+    "lastLogin": "2026-05-01T10:39:20.340Z"
+  },
+  {
+    "id": 1777631974260,
+    "username": "hoang",
+    "password": "123",
+    "registeredAt": "2026-05-01T10:39:34.260Z",
+    "lastLogin": "2026-05-01T10:39:35.011Z"
+  }
+]
